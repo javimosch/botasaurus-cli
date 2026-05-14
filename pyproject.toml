@@ -1,0 +1,15 @@
+[project]
+name = "botasaurus-cli"
+version = "0.1.0"
+description = "Web scraping from the command line — Cloudflare bypass, anti-detect, JSON output"
+requires-python = ">=3.9"
+dependencies = [
+    "botasaurus>=3.1.0",
+]
+
+[project.scripts]
+botasaurus-cli = "botasaurus_cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
